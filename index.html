@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر عشرة | كل شيء بـ 10 ريال فقط</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="عشرة هو متجر إلكتروني سعودي حديث يقدم لك أفضل المنتجات المختارة بعناية: أدوات منزلية، إلكترونيات، عناية شخصية، وقرطاسية. كل شيء بسعر موحد 10 ريال فقط!">
+    <meta name="keywords" content="متجر عشرة, 10 ريال, متجر 10 ريال, تسوق اونلاين, أدوات منزلية, قرطاسية, إكسسوارات جوال, عناية شخصية, السعودية">
+    <meta name="author" content="عشرة">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="متجر عشرة | كل شيء بـ 10 ريال فقط">
+    <meta property="og:description" content="تسوّق تشكيلة واسعة من المنتجات بجودة عالية وسعر موحد 10 ريال سعودي.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="light-theme">
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo">
+                <span class="logo-icon">10</span>
+                <span class="logo-text">عشرة<span class="dot">.</span></span>
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search-wrapper">
+                <input type="text" id="search-input" placeholder="ابحث عن منتج..." aria-label="البحث عن المنتجات">
+                <button class="search-btn" aria-label="بحث">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+            </div>
+
+            <!-- Controls (Theme & Cart) -->
+            <div class="header-controls">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="control-btn" aria-label="تغيير المظهر">
+                    <!-- Moon Icon (for Light Mode) -->
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <!-- Sun Icon (for Dark Mode) -->
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+
+                <!-- Cart Button -->
+                <button id="cart-toggle" class="cart-trigger-btn" aria-label="سلة التسوق">
+                    <div class="cart-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        <span id="cart-badge" class="cart-count-badge">0</span>
+                    </div>
+                    <span class="cart-text-val">السلة (0 ر.س)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">تسوّق ذكي وسعر موحد</span>
+                <h1 class="hero-title">كل شيء بـ <span class="highlight">10 ريال</span> فقط!</h1>
+                <p class="hero-desc">نوفر لك مئات المنتجات من الأدوات المنزلية، العناية الشخصية، إكسسوارات الجوال، والقرطاسية بجودة عالية وسعر موحد ومناسب للجميع.</p>
+                <div class="hero-actions">
+                    <a href="#store-catalog" class="btn btn-primary btn-large">تصفح المنتجات الآن</a>
+                    <div class="badge-shipping">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                        <span>توصيل سريع لكافة مدن المملكة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-grid">
+                    <div class="floating-card c1">
+                        <span class="card-icon">🛍️</span>
+                        <span>منتجات متنوعة</span>
+                    </div>
+                    <div class="floating-card c2">
+                        <span class="card-icon">⚡</span>
+                        <span>توفير حقيقي</span>
+                    </div>
+                    <div class="floating-card c3">
+                        <span class="card-icon">🇸🇦</span>
+                        <span>السعر شامل الضريبة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main id="store-catalog" class="main-container">
+        <!-- Home View Container -->
+        <div id="home-view">
+            <!-- Categories Filters -->
+            <section class="categories-section">
+                <h2 class="section-title">أقسام المتجر</h2>
+                <div class="categories-container" id="categories-list">
+                    <button class="category-chip active" data-category="all">الكل</button>
+                    <button class="category-chip" data-category="kitchen">أدوات المطبخ</button>
+                    <button class="category-chip" data-category="personal-care">العناية الشخصية</button>
+                    <button class="category-chip" data-category="stationery">القرطاسية والمكتب</button>
+                    <button class="category-chip" data-category="electronics">إكسسوارات الجوال</button>
+                    <button class="category-chip" data-category="toys">ألعاب وهدايا</button>
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <div class="products-header">
+                    <div class="products-count">يتم عرض <span id="products-count-val">0</span> منتج</div>
+                    <div class="sort-wrapper">
+                        <label for="sort-select">ترتيب حسب:</label>
+                        <select id="sort-select" aria-label="ترتيب المنتجات">
+                            <option value="default">الافتراضي</option>
+                            <option value="name-asc">الاسم (أ-ي)</option>
+                            <option value="rating-desc">الأعلى تقييماً</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be generated dynamically via JavaScript -->
+                    <div class="loading-spinner">جاري تحميل المنتجات...</div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Product Page View Container -->
+        <div id="product-view" style="display: none;">
+            <!-- Rendered dynamically via JavaScript -->
+        </div>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features-bar">
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div class="feature-info">
+                <h3>جودة مضمونة</h3>
+                <p>منتجات منتقاة بجودة عالية</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <div class="feature-info">
+                <h3>توصيل لكافة المناطق</h3>
+                <p>شحن سريع إلى باب منزلك</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+            </div>
+            <div class="feature-info">
+                <h3>سعر موحد</h3>
+                <p>10 ريال فقط شامل الضريبة</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </div>
+            <div class="feature-info">
+                <h3>دعم متواصل</h3>
+                <p>خدمة عملاء على مدار الساعة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer-overlay">
+        <div class="cart-drawer">
+            <div class="cart-drawer-header">
+                <div class="cart-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span>سلة التسوق (<span id="cart-drawer-count">0</span>)</span>
+                </div>
+                <button id="cart-close-btn" class="close-btn" aria-label="إغلاق السلة">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            
+            <div class="cart-drawer-body" id="cart-drawer-items">
+                <!-- Cart items will be loaded dynamically -->
+                <div class="empty-cart-message">
+                    <span class="empty-cart-icon">🛒</span>
+                    <p>سلة التسوق فارغة حالياً</p>
+                    <a href="#store-catalog" class="btn btn-secondary btn-sm close-cart-link">ابدأ التسوق</a>
+                </div>
+            </div>
+
+            <div class="cart-drawer-footer" id="cart-drawer-footer">
+                <div class="price-row">
+                    <span>مجموع المنتجات:</span>
+                    <span id="cart-subtotal" class="price-val">0 ر.س</span>
+                </div>
+                <div class="price-row text-muted">
+                    <span>ضريبة القيمة المضافة (15%):</span>
+                    <span>مشمولة في السعر</span>
+                </div>
+                <div class="price-row">
+                    <span>الشحن والتوصيل:</span>
+                    <span id="cart-shipping" class="price-val">15 ر.س</span>
+                </div>
+                <div class="price-row total-row">
+                    <span>الإجمالي الكلي:</span>
+                    <span id="cart-total" class="price-val text-primary">0 ر.س</span>
+                </div>
+                
+                <button id="checkout-trigger-btn" class="btn btn-primary btn-block">
+                    <span>الانتقال لإتمام الطلب</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Checkout Modal (Wizard) -->
+    <div id="checkout-modal" class="modal-overlay">
+        <div class="modal-container modal-large">
+            <button class="modal-close-btn" id="checkout-modal-close" aria-label="إغلاق">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            
+            <div class="checkout-wizard">
+                <!-- Wizard Progress Bar -->
+                <div class="wizard-progress">
+                    <div class="progress-step active" id="step-dot-1">
+                        <div class="step-num">1</div>
+                        <div class="step-title">بيانات الشحن</div>
+                    </div>
+                    <div class="progress-line" id="progress-line-1"></div>
+                    <div class="progress-step" id="step-dot-2">
+                        <div class="step-num">2</div>
+                        <div class="step-title">طريقة الدفع</div>
+                    </div>
+                    <div class="progress-line" id="progress-line-2"></div>
+                    <div class="progress-step" id="step-dot-3">
+                        <div class="step-num">3</div>
+                        <div class="step-title">تأكيد الطلب</div>
+                    </div>
+                </div>
+
+                <!-- Wizard Steps -->
+                <div class="wizard-steps-container">
+                    <!-- Step 1: Shipping Form -->
+                    <div class="wizard-step-content active" id="wizard-step-1">
+                        <h2 class="wizard-step-heading">عنوان الشحن والتوصيل</h2>
+                        <form id="shipping-form" class="checkout-form">
+                            <div class="form-group">
+                                <label for="cust-name">الاسم الكامل *</label>
+                                <input type="text" id="cust-name" required placeholder="أدخل اسمك الثلاثي">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cust-phone">رقم الجوال *</label>
+                                    <div class="phone-input-wrapper">
+                                        <input type="tel" id="cust-phone" required placeholder="5xxxxxxxx" pattern="5[0-9]{8}">
+                                        <span class="phone-prefix">+966</span>
+                                    </div>
+                                    <span class="input-hint">مثال: 512345678 (9 أرقام يبدأ بـ 5)</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cust-city">المدينة *</label>
+                                    <select id="cust-city" required>
+                                        <option value="" disabled selected>اختر المدينة</option>
+                                        <option value="الرياض">الرياض</option>
+                                        <option value="جدة">جدة</option>
+                                        <option value="مكة المكرمة">مكة المكرمة</option>
+                                        <option value="المدينة المنورة">المدينة المنورة</option>
+                                        <option value="الدمام">الدمام</option>
+                                        <option value="الخبر">الخبر</option>
+                                        <option value="أبها">أبها</option>
+                                        <option value="تبوك">تبوك</option>
+                                        <option value="بريدة">بريدة</option>
+                                        <option value="حائل">حائل</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-address">عنوان التوصيل بالتفصيل *</label>
+                                <input type="text" id="cust-address" required placeholder="اسم الحي، الشارع، رقم المنزل">
+                            </div>
+                            
+                            <div class="wizard-actions">
+                                <button type="button" class="btn btn-secondary modal-close-trigger">إلغاء</button>
+                                <button type="submit" class="btn btn-primary">
+                                    <span>الاستمرار للدفع</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Step 2: Payment -->
+                    <div class="wizard-step-content" id="wizard-step-2">
+                        <h2 class="wizard-step-heading">اختر طريقة الدفع المناسبة</h2>
+                        
+                        <div class="payment-methods-grid">
+                            <!-- mada -->
+                            <label class="payment-card active">
+                                <input type="radio" name="payment-method" value="mada" checked>
+                                <div class="payment-card-content">
+                                    <div class="payment-brand">
+                                        <span class="brand-badge mada">مدى mada</span>
+                                    </div>
+                                    <div class="payment-details">
+                                        <h3>بطاقة مدى البنكية</h3>
+                                        <p>الدفع الآمن واللحظي عبر بطاقتك البنكية</p>
+                                    </div>
+                                </div>
+                            </label>
+                            
+                            <!-- Apple Pay -->
+                            <label class="payment-card">
+                                <input type="radio" name="payment-method" value="applepay">
+                                <div class="payment-card-content">
+                                    <div class="payment-brand">
+                                        <span class="brand-badge applepay">Apple Pay</span>
+                                    </div>
+                                    <div class="payment-details">
+                                        <h3>Apple Pay</h3>
+                                        <p>ادفع بلمسة واحدة بكل سهولة وأمان</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Credit Card -->
+                            <label class="payment-card">
+                                <input type="radio" name="payment-method" value="card">
+                                <div class="payment-card-content">
+                                    <div class="payment-brand">
+                                        <span class="brand-badge credit">Visa / MasterCard</span>
+                                    </div>
+                                    <div class="payment-details">
+                                        <h3>البطاقة الائتمانية</h3>
+                                        <p>فيزا أو ماستركارد</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Cash on Delivery -->
+                            <label class="payment-card">
+                                <input type="radio" name="payment-method" value="cod">
+                                <div class="payment-card-content">
+                                    <div class="payment-brand">
+                                        <span class="brand-badge cod">COD</span>
+                                    </div>
+                                    <div class="payment-details">
+                                        <h3>الدفع عند الاستلام</h3>
+                                        <p>ادفع نقداً أو بالبطاقة عند وصول المندوب</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Card details sub-form (hidden if COD) -->
+                        <div id="card-fields-container" class="card-fields-container">
+                            <div class="form-group">
+                                <label for="card-num">رقم البطاقة *</label>
+                                <input type="text" id="card-num" placeholder="4000 1234 5678 9010" pattern="[0-9 ]{15,19}" maxlength="19">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="card-expiry">تاريخ الانتهاء *</label>
+                                    <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-cvv">الرمز السري (CVV) *</label>
+                                    <input type="password" id="card-cvv" placeholder="•••" maxlength="4">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="order-summary-box">
+                            <h3>ملخص الحساب</h3>
+                            <div class="summary-line">
+                                <span>إجمالي المنتجات:</span>
+                                <span id="summary-subtotal">0 ر.س</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>رسوم التوصيل:</span>
+                                <span id="summary-shipping">15 ر.س</span>
+                            </div>
+                            <div class="summary-line total">
+                                <span>الإجمالي النهائي للطلب:</span>
+                                <span id="summary-total">0 ر.س</span>
+                            </div>
+                        </div>
+
+                        <div class="wizard-actions">
+                            <button type="button" class="btn btn-secondary" id="payment-back-btn">رجوع</button>
+                            <button type="button" class="btn btn-primary" id="confirm-order-btn">
+                                <span>تأكيد وشراء الطلب</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Success Screen -->
+                    <div class="wizard-step-content text-center" id="wizard-step-3">
+                        <div class="success-icon-animation">
+                            <div class="success-checkmark">
+                                <div class="check-icon">
+                                    <span class="icon-line line-tip"></span>
+                                    <span class="icon-line line-long"></span>
+                                    <div class="icon-circle"></div>
+                                    <div class="icon-fix"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h2 class="success-title">شكراً لك! تم استلام طلبك بنجاح</h2>
+                        <p class="success-message">طلبك الآن قيد المعالجة، وسيقوم فريق التوصيل بالتواصل معك قريباً لتسليم الشحنة.</p>
+                        
+                        <div class="receipt-card">
+                            <div class="receipt-header">
+                                <h3>تفاصيل الفاتورة</h3>
+                                <span class="receipt-id" id="receipt-order-id">#ASH-10204</span>
+                            </div>
+                            <div class="receipt-body">
+                                <div class="receipt-row">
+                                    <span>الاسم:</span>
+                                    <span id="receipt-name">حسن علي</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span>المدينة:</span>
+                                    <span id="receipt-city">الرياض</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span>رقم الجوال:</span>
+                                    <span id="receipt-phone">+966 501234567</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span>طريقة الدفع:</span>
+                                    <span id="receipt-payment">الدفع عند الاستلام</span>
+                                </div>
+                                <hr class="receipt-divider">
+                                <div class="receipt-row font-bold">
+                                    <span>المجموع الكلي:</span>
+                                    <span id="receipt-total" class="text-primary">35 ر.س</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="success-actions">
+                            <button type="button" class="btn btn-secondary btn-large" id="print-receipt-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                                <span>طباعة الفاتورة</span>
+                            </button>
+                            <button type="button" class="btn btn-primary btn-large" id="success-done-btn">العودة للمتجر</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo">
+                    <span class="logo-icon">10</span>
+                    <span class="logo-text">عشرة<span class="dot">.</span></span>
+                </a>
+                <p>وجهتك الأولى للتسوق الذكي وتوفير المال. كل منتجاتنا بسعر ثابت وموحد 10 ر.س شامل ضريبة القيمة المضافة.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#store-catalog">تصفح المنتجات</a></li>
+                    <li><a href="#" class="cart-trigger-link">سلة التسوق</a></li>
+                    <li><a href="#">سياسة التوصيل والشحن</a></li>
+                    <li><a href="#">سياسة الاسترجاع والاستبدال</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>تواصل معنا</h3>
+                <p>نحن هنا لمساعدتك في أي وقت:</p>
+                <ul>
+                    <li>✉️ support@ashara10.com</li>
+                    <li>📞 920010101 (الرقم الموحد)</li>
+                    <li>📍 الرياض، المملكة العربية السعودية</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 لمتجر عشرة.</p>
+            <div class="payment-logos">
+                <span class="logo-mini mada">مدى</span>
+                <span class="logo-mini apple">Apple Pay</span>
+                <span class="logo-mini visa">Visa</span>
+                <span class="logo-mini master">Mastercard</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="app.js?v=2"></script>
+</body>
+</html>
